@@ -5,3 +5,4 @@ A collection of custom scripts one-offs and add-ons for dashboards and recipes f
 ## Contents
 
 - [vnc-viewer](vnc-viewer) - a dashboard button that opens RealVNC Viewer to an IP address event
+- [web-ui](web-ui) - a dashboard button that opens a web page at an IP address event

@@ -1,0 +1,7 @@
+/* Renders the button label as the Font Awesome link glyph */
+.web-connect::before {
+  font-family: FontAwesome;
+  font-weight: 900;
+  font-size: 20px;
+  content: '\f0c1'; /* I prefer '\f0ac' globe but requires FA Pro */
+}
