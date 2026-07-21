@@ -1,0 +1,12 @@
+/* OPTIONAL: makes the button appear as just the VNC logo, with no default button styling */
+.vnc-connect {
+  width: 40px;
+  height: 40px;
+  border: none;
+  padding: 0;
+  background: transparent url('../img/vnc-logo.png') no-repeat center / contain;
+}
+
+.vnc-connect p {
+  display: none;
+}

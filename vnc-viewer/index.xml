@@ -1,0 +1,13 @@
+<!-- Minimal example dashboard -->
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="v1/index.xsl"?>
+<pages title='VNC' css='css/custom.css' js='js/custom.js'>
+  <page title='Main'>
+    <row>
+      <column>
+        <title>Sample VNC Button</title>
+        <button class='vnc-connect' event='My Device ipAddress'></button>
+      </column>
+    </row>
+  </page>
+</pages>
