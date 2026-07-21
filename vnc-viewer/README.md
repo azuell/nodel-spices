@@ -18,5 +18,6 @@ A dashboard button that opens RealVNC Viewer to the IP address stored in a node 
    <button class='vnc-connect' event='My Device ipAddress'></button>
    ```
 4. Bind the event in the Nodel UI:
+   
    <img src=".readme-imgs/bindings.png" alt="Nodel bindings screenshot" width="500">
-5. Restart node
+6. Restart node
