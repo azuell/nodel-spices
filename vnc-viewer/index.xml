@@ -1,6 +1,6 @@
-<!-- Minimal example dashboard -->
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="v1/index.xsl"?>
+<!-- Minimal example dashboard -->
 <pages title='VNC' css='css/custom.css' js='js/custom.js'>
   <page title='Main'>
     <row>
